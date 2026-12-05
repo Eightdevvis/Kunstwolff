@@ -1,6 +1,12 @@
 {
   "bugs": [
     {
+      "id": "2026-12-05T06-27-27-668Z-ipa7",
+      "text": "Bei https://www.kunstwolff.de/szenenmaler/\nist das kleinere Bild schön im abgerundetem Kästchen\nbei https://www.kunstwolff.de/mannheim  ist das verkleinerte Bild mit einer großen freien weißen Fläche und grauem Nebel nicht optimal",
+      "erstellt": "2026-12-05T06:27:27.668Z",
+      "status": "offen"
+    },
+    {
       "id": "2026-11-23T22-12-08-973Z-a5hu",
       "text": "Hi, das Titelbild läßt sich immer noch nur sprunghaft skalieren. So ist z.B: auf der Mannheim Seite das Bild enteder zu grß, dass man das Zeichnen nicht mehr sieht, oder nach Verschieben so klein, das ein eißer Hintergrund entsteteht, der mit dem grauen Übergang nicht gut aussieht.",
       "erstellt": "2026-11-23T22:12:08.973Z",
