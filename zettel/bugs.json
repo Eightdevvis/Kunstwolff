@@ -1,6 +1,12 @@
 {
   "bugs": [
     {
+      "id": "2026-12-05T06-28-48-142Z-xo72",
+      "text": "Auf der Hauptseite würde ich im Slider doch alle Bilder durchlaufen lassen, es gibt so viele schöne und man sieht dann direkt auch mehr von allen Bereichen.",
+      "erstellt": "2026-12-05T06:28:48.142Z",
+      "status": "offen"
+    },
+    {
       "id": "2026-12-05T06-27-27-668Z-ipa7",
       "text": "Bei https://www.kunstwolff.de/szenenmaler/\nist das kleinere Bild schön im abgerundetem Kästchen\nbei https://www.kunstwolff.de/mannheim  ist das verkleinerte Bild mit einer großen freien weißen Fläche und grauem Nebel nicht optimal",
       "erstellt": "2026-12-05T06:27:27.668Z",
