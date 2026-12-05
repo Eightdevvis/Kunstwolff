@@ -509,7 +509,8 @@
         "schweiz"
       ]
     },
-    "priority": 251
+    "priority": 251,
+    "enabled": false
   },
   "default/karikaturist-weihnachtsfeier-gasthaus-kaut-leidenborn-rheinland-pfalz.webp": {
     "categories": [
@@ -528,7 +529,8 @@
         "rheinland-pfalz"
       ]
     },
-    "priority": 249
+    "priority": 249,
+    "enabled": false
   },
   "default/karikaturistin-rahmenprogramm-wewihnachtsfeier-taunusstein.webp": {
     "categories": [
@@ -543,7 +545,8 @@
       "events": [],
       "landings": []
     },
-    "priority": 248
+    "priority": 248,
+    "enabled": false
   },
   "default/speed-painting-christmas-party-saarlouis.webp": {
     "categories": [
@@ -558,7 +561,8 @@
       ],
       "landings": []
     },
-    "priority": 247
+    "priority": 247,
+    "enabled": false
   },
   "default/un-couple-heureux-montre-fièrement-son-portrait-caricatural-personnalisé-lors-d-une-foire-d-art-au-luxembourg-entouré-d-autres-oeuvres-de-bande-dessinée.webp": {
     "categories": [],
@@ -2937,7 +2941,8 @@
     },
     "priority": 248,
     "altOverride": "Junge hübsche Frauzeigt begeistert ihre witzige Schnellzeichnung mitF ahrrad bei Monnem Bike im Q6Q7 in Mannheim",
-    "title": "Bitte lächeln!"
+    "title": "Bitte lächeln!",
+    "enabled": false
   },
   "mannheim/live-digital-painting-mario-party-hive-mannheim.webp": {
     "categories": [],
@@ -4218,7 +4223,8 @@
     },
     "priority": 245,
     "altOverride": "paar zeigt seine lustigen schnellportraets passend zur Vorweihnachtszeit in europa galerie saarbruecken",
-    "title": "Spaß zur Weihnachtszeit mit karikaturen"
+    "title": "Spaß zur Weihnachtszeit mit karikaturen",
+    "enabled": false
   },
   "saarbruecken/schnellzeichnerin-messe-kongrsshalle-saarbruecken.webp": {
     "categories": [
@@ -4273,7 +4279,8 @@
         "saarbruecken"
       ]
     },
-    "priority": 246
+    "priority": 246,
+    "enabled": false
   },
   "saarland/brautpaar-zeigt-hochzeits-zeichnung-von-schnellzeichner-bistro-bagatelle-saarland.webp": {
     "categories": [
