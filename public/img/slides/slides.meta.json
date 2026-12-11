@@ -3037,7 +3037,8 @@
       "events": [],
       "landings": []
     },
-    "priority": 15
+    "priority": 15,
+    "enabled": false
   },
   "mediathek/1000031366.webp": {
     "categories": [
@@ -3093,7 +3094,8 @@
       "events": [],
       "landings": []
     },
-    "priority": 13
+    "priority": 13,
+    "enabled": false
   },
   "mediathek/1000031528.webp": {
     "categories": [
