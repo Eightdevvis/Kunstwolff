@@ -940,7 +940,8 @@
     },
     "priority": 10,
     "altOverride": "Graphic Recording live von Bürgermeister auf einem Event in Rhein-Main",
-    "title": "Live-Kunst zur Begleitung von Sportler-Ehrung in Hessen"
+    "title": "Live-Kunst zur Begleitung von Sportler-Ehrung in Hessen",
+    "enabled": false
   },
   "events/schulung/digital-speedpainter-trade-show.webp": {
     "categories": [],
