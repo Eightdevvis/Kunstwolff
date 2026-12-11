@@ -5761,7 +5761,8 @@
       "skills": [
         "szenenmaler"
       ]
-    }
+    },
+    "enabled": false
   },
   "mediathek/img_20261018_002057.webp": {
     "categories": [
