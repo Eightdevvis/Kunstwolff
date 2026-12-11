@@ -717,7 +717,8 @@
       "landings": [
         "hessen"
       ]
-    }
+    },
+    "enabled": false
   },
   "events/messe/digital-artist.webp": {
     "categories": [],
@@ -1127,7 +1128,8 @@
       ],
       "landings": []
     },
-    "priority": 5
+    "priority": 5,
+    "enabled": false
   },
   "events/tagung/digital-live-big-portrait-painting-trade-fair-cologne.webp": {
     "categories": [],
@@ -1786,7 +1788,8 @@
         "hanau"
       ]
     },
-    "priority": 1
+    "priority": 1,
+    "enabled": false
   },
   "hanau/schnellzeichner-mitarbeiter-schulung-hanau.webp": {
     "categories": [
@@ -2504,7 +2507,8 @@
     },
     "priority": 1,
     "altOverride": "Caricaturiste assise à un chevalet dessinant en luxembourg",
-    "title": "Szenenmaler Luxembourg"
+    "title": "Szenenmaler Luxembourg",
+    "enabled": false
   },
   "luxembourg/3_dessin-caricature-couple-amoureux-animation-evenement.webp": {
     "categories": [
@@ -2694,7 +2698,8 @@
         "luxembourg"
       ]
     },
-    "priority": 12
+    "priority": 12,
+    "enabled": false
   },
   "main-taunus-kreis/digitale-karikaturen-wickerbachalm-hochheim.webp": {
     "categories": [
@@ -3067,7 +3072,8 @@
       "landings": []
     },
     "priority": 236,
-    "altOverride": "2 junge Damen zeigen strahlend ihr Aquarell-Porträt von Live-Künstlerin beim Erlebniswochenende im Q6Q7 in Mannheim"
+    "altOverride": "2 junge Damen zeigen strahlend ihr Aquarell-Porträt von Live-Künstlerin beim Erlebniswochenende im Q6Q7 in Mannheim",
+    "enabled": false
   },
   "mediathek/1000031509.webp": {
     "categories": [
@@ -3159,7 +3165,8 @@
     },
     "priority": 239,
     "altOverride": "Live-painting-fairground-drawing",
-    "title": "Szenenmalerei vom Fahrgeschäft auf dem Bad Vilbeler Markt"
+    "title": "Szenenmalerei vom Fahrgeschäft auf dem Bad Vilbeler Markt",
+    "enabled": false
   },
   "mediathek/acrylgemaelde-brautpaar-hochzeitsmaler-event-karlsruhe.webp": {
     "categories": [
@@ -3371,7 +3378,8 @@
       "events": [],
       "landings": []
     },
-    "priority": 1
+    "priority": 1,
+    "enabled": false
   },
   "mediathek/img_20240316_154730.webp": {
     "categories": [
@@ -4245,7 +4253,8 @@
         "saarbruecken"
       ]
     },
-    "priority": 244
+    "priority": 244,
+    "enabled": false
   },
   "saarbruecken/schnellzeichnerin-mr.-wash-saarbruecken.webp": {
     "categories": [
@@ -4262,7 +4271,8 @@
         "saarbruecken"
       ]
     },
-    "priority": 243
+    "priority": 243,
+    "enabled": false
   },
   "saarbruecken/schnellzeichnerin-saarland-sylvester-event-spielbanken-saarbruecken.webp": {
     "categories": [
@@ -4682,7 +4692,8 @@
         "stuttgart"
       ]
     },
-    "priority": 1
+    "priority": 1,
+    "enabled": false
   },
   "stuttgart/funny-picture-speed-painting-trade-fair---kopie.webp": {
     "categories": [
@@ -5717,5 +5728,60 @@
     "categories": [],
     "priority": 252,
     "tags": {}
+  },
+  "mediathek/pxl_20260220_163010911.long_exposure-01.cover.webp": {
+    "categories": [
+      "Szenenmaler"
+    ],
+    "priority": 253,
+    "tags": {
+      "skills": [
+        "szenenmaler"
+      ]
+    }
+  },
+  "mediathek/pxl_20260220_173809386.mp.webp": {
+    "categories": [
+      "Szenenmaler"
+    ],
+    "priority": 252,
+    "tags": {
+      "skills": [
+        "szenenmaler"
+      ]
+    }
+  },
+  "mediathek/img_20261017_214519.webp": {
+    "categories": [
+      "Szenenmaler"
+    ],
+    "priority": 256,
+    "tags": {
+      "skills": [
+        "szenenmaler"
+      ]
+    }
+  },
+  "mediathek/img_20261018_002057.webp": {
+    "categories": [
+      "Szenenmaler"
+    ],
+    "priority": 255,
+    "tags": {
+      "skills": [
+        "szenenmaler"
+      ]
+    }
+  },
+  "mediathek/szenenmalerei-event.webp": {
+    "categories": [
+      "Szenenmaler"
+    ],
+    "priority": 254,
+    "tags": {
+      "skills": [
+        "szenenmaler"
+      ]
+    }
   }
 }
